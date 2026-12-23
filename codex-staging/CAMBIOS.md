@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v1.3.1 · 2026-12-23
+
+Sin cambios en las herramientas. Corrige la página de aceptación: los botones «Guardar mi decisión» y «Cerrar sesión» respondían con un error en vez de hacer su trabajo.
+
+- Herramientas: `diagnosticar_acceso`, `estado_del_servicio`, `mis_servicios`, `quien_soy`, `ver_cambios`
+- Skills: `consultar-mi-cuenta`
+- Datos: sin manifiesto
+
 ## v1.3.0 · 2026-12-23
 
 Sin cambios en las herramientas. El servicio suma una página web donde una persona acepta los términos de uso y autoriza el tratamiento de sus datos, con la misma cuenta con que se conecta. Por ahora sólo funciona en el entorno de pruebas.
