@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v1.3.3 · 2026-12-24
+
+Sin cambios en las herramientas. La página de aceptación queda preparada para iniciar sesión sin el aviso de «aplicación no verificada»; el aviso desaparece cuando se registre la página en el servicio de inicio de sesión.
+
+- Herramientas: `diagnosticar_acceso`, `estado_del_servicio`, `mis_servicios`, `quien_soy`, `ver_cambios`
+- Skills: `consultar-mi-cuenta`
+- Datos: sin manifiesto
+
 ## v1.3.2 · 2026-12-23
 
 Sin cambios en las herramientas. La página donde se aceptan los términos de uso y se autoriza el tratamiento de datos queda disponible también en el servicio definitivo, no sólo en el de pruebas.
