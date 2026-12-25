@@ -4,6 +4,16 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v1.4.0 · 2026-12-25
+
+Sin cambios en las herramientas. Nueva página web de cuenta (`/cuenta`): tras iniciar sesión muestra, por cada saber, si se entra por contrato o con un plan, la promoción vigente y hasta cuándo dura, los créditos usados y disponibles y cuándo se renuevan; los documentos aceptados; y los mensajes de MindTheContext para esa cuenta. Sólo muestra: no cambia nada.
+
+Comparte el inicio de sesión de la página de aceptación. A quien entra por contrato no se le muestra consumo, porque no se mide. La página necesita la migración 074 de la plataforma; mientras no esté aplicada responde «no pudimos cargar tu cuenta».
+
+- Herramientas: `diagnosticar_acceso`, `estado_del_servicio`, `mis_servicios`, `quien_soy`, `ver_cambios`
+- Skills: `consultar-mi-cuenta`
+- Datos: sin manifiesto
+
 ## v1.3.4 · 2026-12-24
 
 Sin cambios en las herramientas. Al iniciar sesión en la página de aceptación ya no aparece el aviso de «aplicación no verificada».
